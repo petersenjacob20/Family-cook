@@ -26323,7 +26323,7 @@
         },
         {
           "who": "adult",
-          "text": "Turn the heat to low. Stir the egg mix and the spinach into the pot until steaming and a bit thicker. Do not boil.",
+          "text": "Stir in the egg mix and the spinach over low heat, below a simmer, until it reaches 160°F (steaming and a bit thicker). Do not boil.",
           "minutes": 3,
           "timer_min": 2,
           "hazard": "hot",
@@ -26688,6 +26688,14 @@
           "optional": true
         },
         {
+          "key": "chives",
+          "name": "fresh chives",
+          "qty": 1,
+          "unit": "bunch",
+          "section": "produce",
+          "optional": true
+        },
+        {
           "key": "garlic-powder",
           "name": "garlic powder",
           "section": "pantry",
@@ -26758,7 +26766,7 @@
         },
         {
           "who": "adult",
-          "text": "Turn off the heat. Stir in the cheese and sour cream until melted. Top with bacon bits. Let little ones' bowls cool well.",
+          "text": "Turn off the heat. Stir in cheese and sour cream until melted. Top with bacon bits and chives if using. Let little ones' bowls cool well.",
           "minutes": 3,
           "hazard": "hot",
           "safety": "Hot food. Let it cool before {kid} touches it."
@@ -26806,7 +26814,7 @@
       },
       "photo": {
         "src": "photos/loaded-baked-potato-soup-sneaky-cauliflower.webp",
-        "alt": "Bowl of thick creamy potato soup topped with melted cheddar, bacon bits and a dollop of sour cream"
+        "alt": "Bowl of thick creamy potato soup topped with melted cheddar, bacon bits, a dollop of sour cream and chopped chives"
       }
     },
     {
@@ -26895,6 +26903,14 @@
           "check_label": true
         },
         {
+          "key": "cilantro",
+          "name": "fresh cilantro",
+          "qty": 1,
+          "unit": "bunch",
+          "section": "produce",
+          "optional": true
+        },
+        {
           "key": "cooking-spray",
           "name": "cooking spray",
           "section": "pantry",
@@ -26949,7 +26965,7 @@
         },
         {
           "who": "adult",
-          "text": "Bake. Take the wedges out at 8 minutes. Keep the dish in until whites and yolks are firm all the way through.",
+          "text": "Bake at 400°F for 14 minutes. Take the wedges out at 8 minutes. Keep the dish in until whites and yolks are firm all the way through.",
           "minutes": 14,
           "timer_min": 14,
           "hazard": "hot",
@@ -26957,7 +26973,7 @@
         },
         {
           "who": "adult",
-          "text": "Serve with the wedges. Mash the egg and beans, and break wedges small for little ones; let it cool.",
+          "text": "Serve with the wedges and cilantro if using. Mash the egg and beans, and break wedges small for little ones; let it cool.",
           "minutes": 3,
           "hazard": "hot",
           "safety": "Hot food. Let it cool before {kid} touches it."
@@ -27008,7 +27024,7 @@
       },
       "photo": {
         "src": "photos/baked-huevos-rancheros-tortilla-wedges.webp",
-        "alt": "Baking dish of refried beans with baked eggs, salsa and melted cheese, with crispy tortilla wedges"
+        "alt": "Baking dish of refried beans with baked eggs, salsa and melted cheese, with crispy tortilla wedges and cilantro"
       }
     },
     {
