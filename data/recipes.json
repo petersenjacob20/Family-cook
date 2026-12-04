@@ -1369,6 +1369,56 @@
       "changes": "Center-cropped to 4:3; resized to 720×540; converted to WebP; no metadata."
     },
     {
+      "id": "skillet-turkey-lasagna-sneaky-zucchini",
+      "title": "Skillet Lasagna with Turkey and Sneaky Zucchini",
+      "source": "original image generated for Family Cook (no third-party source)",
+      "source_url": null,
+      "author": "Family Cook",
+      "license": "original work, no third-party license",
+      "license_url": null,
+      "changes": "Center-cropped to 4:3; resized to 720×540; converted to WebP; no metadata."
+    },
+    {
+      "id": "greek-lemon-chicken-rice-soup",
+      "title": "Greek-Style Lemon Chicken and Rice Soup",
+      "source": "original image generated for Family Cook (no third-party source)",
+      "source_url": null,
+      "author": "Family Cook",
+      "license": "original work, no third-party license",
+      "license_url": null,
+      "changes": "Center-cropped to 4:3; resized to 720×540; converted to WebP; no metadata."
+    },
+    {
+      "id": "egg-foo-young-veggie-patties-gravy",
+      "title": "Egg Foo Young Veggie Patties with Gravy",
+      "source": "original image generated for Family Cook (no third-party source)",
+      "source_url": null,
+      "author": "Family Cook",
+      "license": "original work, no third-party license",
+      "license_url": null,
+      "changes": "Center-cropped to 4:3; resized to 720×540; converted to WebP; no metadata."
+    },
+    {
+      "id": "loaded-baked-potato-soup-sneaky-cauliflower",
+      "title": "Loaded Baked Potato Soup with Sneaky Cauliflower",
+      "source": "original image generated for Family Cook (no third-party source)",
+      "source_url": null,
+      "author": "Family Cook",
+      "license": "original work, no third-party license",
+      "license_url": null,
+      "changes": "Center-cropped to 4:3; resized to 720×540; converted to WebP; no metadata."
+    },
+    {
+      "id": "baked-huevos-rancheros-tortilla-wedges",
+      "title": "Baked Huevos Rancheros with Crispy Tortilla Wedges",
+      "source": "original image generated for Family Cook (no third-party source)",
+      "source_url": null,
+      "author": "Family Cook",
+      "license": "original work, no third-party license",
+      "license_url": null,
+      "changes": "Center-cropped to 4:3; resized to 720×540; converted to WebP; no metadata."
+    },
+    {
       "id": "baked-chicken-taquitos",
       "title": "Baked Chicken Taquitos with Ranch",
       "source": "Wikimedia Commons",
@@ -5581,7 +5631,8 @@
           "name": "lasagna noodles",
           "qty": 1,
           "unit": "box",
-          "section": "pantry"
+          "section": "pantry",
+          "check_label": true
         },
         {
           "key": "ricotta",
@@ -25889,6 +25940,1075 @@
       "photo": {
         "src": "photos/turkey-zucchini-orzo-skillet-spinach.webp",
         "alt": "Skillet of orzo with ground turkey, diced zucchini, tomatoes and spinach, topped with Parmesan and a lemon wedge"
+      }
+    },
+    {
+      "id": "skillet-turkey-lasagna-sneaky-zucchini",
+      "title": "Skillet Lasagna with Turkey and Sneaky Zucchini",
+      "kind": "family",
+      "effort": "easy",
+      "hands_on_min": 20,
+      "total_min": 35,
+      "serves": 4,
+      "tags": [
+        "turkey",
+        "lasagna",
+        "pasta",
+        "zucchini",
+        "spinach"
+      ],
+      "contains": [
+        "dairy",
+        "gluten",
+        "turkey"
+      ],
+      "ingredients": [
+        {
+          "key": "lean-ground-turkey",
+          "name": "93% lean ground turkey",
+          "qty": 1,
+          "unit": "lb",
+          "section": "meat"
+        },
+        {
+          "key": "onion",
+          "name": "yellow onion",
+          "qty": 1,
+          "unit": "",
+          "section": "produce"
+        },
+        {
+          "key": "zucchini",
+          "name": "zucchini",
+          "qty": 1,
+          "unit": "",
+          "section": "produce"
+        },
+        {
+          "key": "baby-spinach",
+          "name": "baby spinach",
+          "qty": 0.5,
+          "unit": "bag",
+          "section": "produce"
+        },
+        {
+          "key": "pasta-sauce",
+          "name": "jar of pasta sauce",
+          "qty": 1,
+          "unit": "jar",
+          "section": "pantry",
+          "check_label": true
+        },
+        {
+          "key": "lasagna-noodles",
+          "name": "lasagna noodles",
+          "qty": 0.5,
+          "unit": "box",
+          "section": "pantry",
+          "check_label": true
+        },
+        {
+          "key": "ricotta",
+          "name": "ricotta cheese",
+          "qty": 1,
+          "unit": "cup",
+          "section": "dairy"
+        },
+        {
+          "key": "shredded-mozzarella",
+          "name": "shredded mozzarella",
+          "qty": 1,
+          "unit": "cup",
+          "section": "dairy"
+        },
+        {
+          "key": "italian-seasoning",
+          "name": "Italian seasoning",
+          "qty": 1,
+          "unit": "tsp",
+          "section": "pantry"
+        },
+        {
+          "key": "parmesan",
+          "name": "grated Parmesan",
+          "qty": 0.25,
+          "unit": "cup",
+          "section": "dairy",
+          "optional": true
+        },
+        {
+          "key": "olive-oil",
+          "name": "olive oil",
+          "section": "pantry",
+          "staple": true
+        },
+        {
+          "key": "garlic-powder",
+          "name": "garlic powder",
+          "section": "pantry",
+          "staple": true
+        },
+        {
+          "key": "salt",
+          "name": "salt",
+          "section": "pantry",
+          "staple": true
+        }
+      ],
+      "steps": [
+        {
+          "who": "adult",
+          "text": "Dice the onion very small and grate the zucchini.",
+          "minutes": 5,
+          "hazard": "sharp",
+          "safety": "Sharp knife. {kid} stays at the table for this part."
+        },
+        {
+          "who": "kid",
+          "text": "Snap the noodles",
+          "how": [
+            "Hold a dry lasagna noodle with both hands",
+            "Snap it into 3 or 4 big pieces",
+            "Pile the pieces in a bowl and count them"
+          ],
+          "learns": [
+            "counting",
+            "helping"
+          ]
+        },
+        {
+          "who": "adult",
+          "text": "Cook the turkey and onion in a little oil in a big deep skillet over medium-high, breaking it up, until 165°F inside.",
+          "minutes": 6,
+          "timer_min": 6,
+          "hazard": "hot",
+          "safety": "Hot stove. Keep {kid} back from the stove."
+        },
+        {
+          "who": "adult",
+          "text": "Stir in the zucchini, pasta sauce, 1.5 cups water, Italian seasoning, garlic powder and salt. Bring to a simmer.",
+          "minutes": 3,
+          "hazard": "hot",
+          "safety": "Hot stove. Keep {kid} back from the stove."
+        },
+        {
+          "who": "adult",
+          "text": "Stir in the broken noodles and push them under the sauce. Cover and simmer, stirring every few minutes, until tender.",
+          "minutes": 12,
+          "timer_min": 12,
+          "hazard": "hot",
+          "safety": "Hot stove. Keep {kid} back from the stove."
+        },
+        {
+          "who": "adult",
+          "text": "Stir in the spinach. Drop spoonfuls of ricotta on top, sprinkle on the mozzarella, cover off the heat for 3 minutes.",
+          "minutes": 4,
+          "timer_min": 3,
+          "hazard": "hot",
+          "safety": "Hot stove. Keep {kid} back from the stove."
+        },
+        {
+          "who": "adult",
+          "text": "Serve with Parmesan. Cut noodles and turkey into small pieces for little ones and let it cool a little.",
+          "minutes": 2,
+          "hazard": "hot",
+          "safety": "Hot food. Let it cool before {kid} touches it."
+        }
+      ],
+      "category": "fitness",
+      "protein_g_per_serving": 44,
+      "protein_note": "About 44 g protein per serving (4 servings), worked out from USDA FoodData Central values for these amounts.",
+      "protein_swaps": [
+        {
+          "id": "skillet-turkey-lasagna-sneaky-zucchini--whole-wheat-lasagna-noodles",
+          "type": "swap",
+          "replaces": "lasagna-noodles",
+          "use": {
+            "key": "whole-wheat-lasagna-noodles",
+            "name": "whole-wheat lasagna noodles",
+            "qty": 0.5,
+            "unit": "box",
+            "section": "pantry"
+          },
+          "optional": true,
+          "check_label": true,
+          "note": "Same amount. Check them a couple of minutes early; they can take a bit longer.",
+          "protein": {
+            "claim": "more protein",
+            "g_per_recipe": null,
+            "g_per_serving": null,
+            "basis": "packaged or canned item; protein varies by product, so no number is given (compare labels)",
+            "fdc_ids": []
+          },
+          "contains": [
+            "gluten"
+          ]
+        }
+      ],
+      "filter": {
+        "tags": [
+          "high-protein",
+          "high-fiber",
+          "turkey",
+          "pasta",
+          "one-pot"
+        ],
+        "protein_g": 44,
+        "fiber_g": 6.2
+      },
+      "photo": {
+        "src": "photos/skillet-turkey-lasagna-sneaky-zucchini.webp",
+        "alt": "Skillet of broken lasagna noodles in red sauce with turkey, melted mozzarella and dollops of ricotta"
+      }
+    },
+    {
+      "id": "greek-lemon-chicken-rice-soup",
+      "title": "Greek-Style Lemon Chicken and Rice Soup",
+      "kind": "family",
+      "effort": "easy",
+      "hands_on_min": 20,
+      "total_min": 30,
+      "serves": 4,
+      "tags": [
+        "chicken",
+        "soup",
+        "rice",
+        "lemon",
+        "spinach"
+      ],
+      "contains": [
+        "chicken",
+        "egg"
+      ],
+      "ingredients": [
+        {
+          "key": "chicken-breast",
+          "name": "boneless chicken breasts",
+          "qty": 1.25,
+          "unit": "lb",
+          "section": "meat"
+        },
+        {
+          "key": "onion",
+          "name": "yellow onion",
+          "qty": 1,
+          "unit": "",
+          "section": "produce"
+        },
+        {
+          "key": "celery",
+          "name": "celery",
+          "qty": 0.25,
+          "unit": "bunch",
+          "section": "produce"
+        },
+        {
+          "key": "shredded-carrots",
+          "name": "shredded carrots",
+          "qty": 1,
+          "unit": "cup",
+          "section": "produce"
+        },
+        {
+          "key": "chicken-broth",
+          "name": "chicken broth (32 oz carton)",
+          "qty": 2,
+          "unit": "box",
+          "section": "pantry",
+          "check_label": true
+        },
+        {
+          "key": "instant-rice",
+          "name": "instant rice",
+          "qty": 1,
+          "unit": "cup",
+          "section": "pantry"
+        },
+        {
+          "key": "eggs",
+          "name": "eggs",
+          "qty": 3,
+          "unit": "",
+          "section": "dairy"
+        },
+        {
+          "key": "lemon",
+          "name": "lemon",
+          "qty": 1,
+          "unit": "",
+          "section": "produce"
+        },
+        {
+          "key": "baby-spinach",
+          "name": "baby spinach",
+          "qty": 0.5,
+          "unit": "bag",
+          "section": "produce"
+        },
+        {
+          "key": "dried-oregano",
+          "name": "dried oregano",
+          "qty": 1,
+          "unit": "tsp",
+          "section": "pantry"
+        },
+        {
+          "key": "olive-oil",
+          "name": "olive oil",
+          "section": "pantry",
+          "staple": true
+        },
+        {
+          "key": "salt",
+          "name": "salt",
+          "section": "pantry",
+          "staple": true
+        },
+        {
+          "key": "pepper",
+          "name": "pepper",
+          "section": "pantry",
+          "staple": true
+        }
+      ],
+      "steps": [
+        {
+          "who": "adult",
+          "text": "Cut the chicken into small bite-size pieces, then wash your hands and board. Dice the onion and celery small.",
+          "minutes": 6,
+          "hazard": "sharp",
+          "safety": "Sharp knife. {kid} stays at the table for this part."
+        },
+        {
+          "who": "kid",
+          "text": "Measure the carrots",
+          "how": [
+            "Scoop shredded carrots into a measuring cup",
+            "Dump the cup into a bowl",
+            "Count how many scoops you make"
+          ],
+          "learns": [
+            "counting",
+            "helping"
+          ]
+        },
+        {
+          "who": "adult",
+          "text": "Cook the onion and celery in a little oil in a big pot over medium until soft.",
+          "minutes": 3,
+          "hazard": "hot",
+          "safety": "Hot stove. Keep {kid} back from the stove."
+        },
+        {
+          "who": "adult",
+          "text": "Add the broth, chicken, oregano, salt and pepper. Bring to a boil.",
+          "minutes": 4,
+          "hazard": "hot",
+          "safety": "Hot stove. Keep {kid} back from the stove."
+        },
+        {
+          "who": "adult",
+          "text": "Stir in the rice and carrots. Simmer until the chicken is 165°F inside and the rice is tender.",
+          "minutes": 8,
+          "timer_min": 8,
+          "hazard": "hot",
+          "safety": "Hot stove. Keep {kid} back from the stove."
+        },
+        {
+          "who": "adult",
+          "text": "Whisk the eggs and the juice of the lemon in a bowl. Slowly whisk in 2 ladles of hot broth, a little at a time.",
+          "minutes": 2,
+          "hazard": "hot",
+          "safety": "Hot stove. Keep {kid} back from the stove."
+        },
+        {
+          "who": "adult",
+          "text": "Turn the heat to low. Stir the egg mix and the spinach into the pot until steaming and a bit thicker. Do not boil.",
+          "minutes": 3,
+          "timer_min": 2,
+          "hazard": "hot",
+          "safety": "Hot stove. Keep {kid} back from the stove."
+        },
+        {
+          "who": "adult",
+          "text": "Ladle into bowls. Cut chicken small for little ones and let the soup cool well before eating.",
+          "minutes": 2,
+          "hazard": "hot",
+          "safety": "Hot food. Let it cool before {kid} touches it."
+        }
+      ],
+      "category": "fitness",
+      "protein_g_per_serving": 43,
+      "protein_note": "About 43 g protein per serving (4 servings), worked out from USDA FoodData Central values for these amounts.",
+      "protein_swaps": [
+        {
+          "id": "greek-lemon-chicken-rice-soup--white-beans",
+          "type": "add",
+          "replaces": null,
+          "use": {
+            "key": "white-beans",
+            "name": "can of white beans",
+            "qty": 1,
+            "unit": "can",
+            "section": "pantry"
+          },
+          "optional": true,
+          "check_label": false,
+          "note": "Drain and rinse, then stir in with the rice. Smash a few for little ones.",
+          "protein": {
+            "claim": "more protein",
+            "g_per_recipe": null,
+            "g_per_serving": null,
+            "basis": "packaged or canned item; protein varies by product, so no number is given (compare labels)",
+            "fdc_ids": []
+          },
+          "contains": []
+        }
+      ],
+      "filter": {
+        "tags": [
+          "high-protein",
+          "chicken",
+          "soups",
+          "one-pot",
+          "quick"
+        ],
+        "protein_g": 43,
+        "fiber_g": 2.7
+      },
+      "photo": {
+        "src": "photos/greek-lemon-chicken-rice-soup.webp",
+        "alt": "Bowl of pale lemony soup with chicken pieces, rice, carrots and spinach, with a lemon wedge"
+      }
+    },
+    {
+      "id": "egg-foo-young-veggie-patties-gravy",
+      "title": "Egg Foo Young Veggie Patties with Gravy",
+      "kind": "family",
+      "effort": "easy",
+      "hands_on_min": 25,
+      "total_min": 30,
+      "serves": 4,
+      "tags": [
+        "chicken",
+        "eggs",
+        "peas",
+        "spinach",
+        "rice"
+      ],
+      "contains": [
+        "chicken",
+        "egg",
+        "gluten",
+        "soy"
+      ],
+      "ingredients": [
+        {
+          "key": "eggs",
+          "name": "eggs",
+          "qty": 8,
+          "unit": "",
+          "section": "dairy"
+        },
+        {
+          "key": "cooked-chicken",
+          "name": "cooked chicken (a store rotisserie chicken works)",
+          "qty": 1.5,
+          "unit": "cup",
+          "section": "meat"
+        },
+        {
+          "key": "frozen-peas-carrots",
+          "name": "frozen peas and carrots",
+          "qty": 0.5,
+          "unit": "bag",
+          "section": "frozen"
+        },
+        {
+          "key": "baby-spinach",
+          "name": "baby spinach",
+          "qty": 0.5,
+          "unit": "bag",
+          "section": "produce"
+        },
+        {
+          "key": "onion",
+          "name": "yellow onion",
+          "qty": 0.5,
+          "unit": "",
+          "section": "produce"
+        },
+        {
+          "key": "instant-rice",
+          "name": "instant rice",
+          "qty": 2,
+          "unit": "cup",
+          "section": "pantry"
+        },
+        {
+          "key": "chicken-broth",
+          "name": "chicken broth (32 oz carton)",
+          "qty": 0.25,
+          "unit": "box",
+          "section": "pantry",
+          "check_label": true
+        },
+        {
+          "key": "low-sodium-soy-sauce",
+          "name": "low-sodium soy sauce",
+          "qty": 1,
+          "unit": "tbsp",
+          "section": "pantry",
+          "check_label": true
+        },
+        {
+          "key": "cornstarch",
+          "name": "cornstarch",
+          "qty": 1,
+          "unit": "tbsp",
+          "section": "pantry"
+        },
+        {
+          "key": "ground-ginger",
+          "name": "ground ginger",
+          "qty": 0.5,
+          "unit": "tsp",
+          "section": "pantry",
+          "optional": true
+        },
+        {
+          "key": "vegetable-or-canola-oil",
+          "name": "vegetable or canola oil",
+          "section": "pantry",
+          "staple": true
+        },
+        {
+          "key": "salt",
+          "name": "salt",
+          "section": "pantry",
+          "staple": true
+        },
+        {
+          "key": "pepper",
+          "name": "pepper",
+          "section": "pantry",
+          "staple": true
+        }
+      ],
+      "steps": [
+        {
+          "who": "adult",
+          "text": "Cook the rice following the box. Keep it covered.",
+          "minutes": 5,
+          "timer_min": 5,
+          "hazard": "hot",
+          "safety": "Hot stove. Keep {kid} back from the stove."
+        },
+        {
+          "who": "adult",
+          "text": "Chop the chicken and spinach small. Dice the onion very small.",
+          "minutes": 5,
+          "hazard": "sharp",
+          "safety": "Sharp knife. {kid} stays at the table for this part."
+        },
+        {
+          "who": "kid",
+          "text": "Pour the peas and carrots",
+          "how": [
+            "Hold a cup of frozen peas and carrots",
+            "Pour them into the big bowl",
+            "Say the colors you see"
+          ],
+          "learns": [
+            "colors",
+            "senses"
+          ]
+        },
+        {
+          "who": "adult",
+          "text": "Beat the eggs with salt and pepper in the bowl. Stir in the chicken, spinach and onion. Wash your hands.",
+          "minutes": 3
+        },
+        {
+          "who": "adult",
+          "text": "Whisk the broth, soy sauce, cornstarch and ginger in a small pot. Stir over medium until thick and bubbly.",
+          "minutes": 3,
+          "hazard": "hot",
+          "safety": "Hot stove. Keep {kid} back from the stove."
+        },
+        {
+          "who": "adult",
+          "text": "Heat oil in a big skillet over medium. Scoop 1/4-cup mounds; cook 3 minutes a side until golden and firm. Do batches.",
+          "minutes": 10,
+          "timer_min": 3,
+          "hazard": "hot",
+          "safety": "Hot stove. Keep {kid} back from the stove."
+        },
+        {
+          "who": "adult",
+          "text": "Serve patties on rice with gravy. Squish the peas and cut patties small for little ones; let them cool.",
+          "minutes": 2,
+          "hazard": "hot",
+          "safety": "Hot food. Let it cool before {kid} touches it."
+        }
+      ],
+      "category": "fitness",
+      "protein_g_per_serving": 34,
+      "protein_note": "About 34 g protein per serving (4 servings), worked out from USDA FoodData Central values for these amounts.",
+      "protein_swaps": [
+        {
+          "id": "egg-foo-young-veggie-patties-gravy--quinoa",
+          "type": "swap",
+          "replaces": "instant-rice",
+          "use": {
+            "key": "quinoa",
+            "name": "quinoa",
+            "qty": 1,
+            "unit": "cup",
+            "section": "pantry"
+          },
+          "optional": true,
+          "check_label": true,
+          "note": "Cook it by the box first and keep it warm; it takes longer than instant rice.",
+          "protein": {
+            "claim": "more protein",
+            "g_per_recipe": null,
+            "g_per_serving": null,
+            "basis": "packaged or canned item; protein varies by product, so no number is given (compare labels)",
+            "fdc_ids": []
+          },
+          "contains": []
+        }
+      ],
+      "filter": {
+        "tags": [
+          "high-protein",
+          "chicken",
+          "bowls",
+          "quick"
+        ],
+        "protein_g": 34,
+        "fiber_g": 2.8
+      },
+      "photo": {
+        "src": "photos/egg-foo-young-veggie-patties-gravy.webp",
+        "alt": "Plate of golden egg patties with peas and carrots on white rice, topped with brown gravy"
+      }
+    },
+    {
+      "id": "loaded-baked-potato-soup-sneaky-cauliflower",
+      "title": "Loaded Baked Potato Soup with Sneaky Cauliflower",
+      "kind": "family",
+      "effort": "easy",
+      "hands_on_min": 20,
+      "total_min": 30,
+      "serves": 4,
+      "tags": [
+        "potato",
+        "soup",
+        "cheddar",
+        "cauliflower",
+        "bacon"
+      ],
+      "contains": [
+        "chicken",
+        "dairy",
+        "gluten",
+        "pork"
+      ],
+      "ingredients": [
+        {
+          "key": "russet-potatoes",
+          "name": "russet potatoes",
+          "qty": 3,
+          "unit": "",
+          "section": "produce"
+        },
+        {
+          "key": "frozen-cauliflower",
+          "name": "frozen cauliflower florets",
+          "qty": 0.5,
+          "unit": "bag",
+          "section": "frozen"
+        },
+        {
+          "key": "onion",
+          "name": "yellow onion",
+          "qty": 1,
+          "unit": "",
+          "section": "produce"
+        },
+        {
+          "key": "butter",
+          "name": "butter",
+          "section": "pantry",
+          "staple": true
+        },
+        {
+          "key": "flour",
+          "name": "flour",
+          "section": "pantry",
+          "staple": true
+        },
+        {
+          "key": "chicken-broth",
+          "name": "chicken broth (32 oz carton)",
+          "qty": 1,
+          "unit": "box",
+          "section": "pantry",
+          "check_label": true
+        },
+        {
+          "key": "milk",
+          "name": "milk",
+          "qty": 1.5,
+          "unit": "cup",
+          "section": "dairy"
+        },
+        {
+          "key": "shredded-cheddar",
+          "name": "shredded cheddar",
+          "qty": 1,
+          "unit": "cup",
+          "section": "dairy"
+        },
+        {
+          "key": "sour-cream",
+          "name": "sour cream",
+          "qty": 0.5,
+          "unit": "cup",
+          "section": "dairy"
+        },
+        {
+          "key": "bacon-bits",
+          "name": "real bacon bits",
+          "qty": 1,
+          "unit": "pkg",
+          "section": "pantry",
+          "optional": true
+        },
+        {
+          "key": "garlic-powder",
+          "name": "garlic powder",
+          "section": "pantry",
+          "staple": true
+        },
+        {
+          "key": "salt",
+          "name": "salt",
+          "section": "pantry",
+          "staple": true
+        },
+        {
+          "key": "pepper",
+          "name": "pepper",
+          "section": "pantry",
+          "staple": true
+        }
+      ],
+      "steps": [
+        {
+          "who": "adult",
+          "text": "Peel the potatoes if you like and dice them about 1/2 inch. Dice the onion small.",
+          "minutes": 6,
+          "hazard": "sharp",
+          "safety": "Sharp knife. {kid} stays at the table for this part."
+        },
+        {
+          "who": "kid",
+          "text": "Scoop the cheese",
+          "how": [
+            "Use a big spoon to scoop shredded cheddar into a measuring cup",
+            "Dump it into a small bowl",
+            "Count the scoops out loud"
+          ],
+          "learns": [
+            "counting",
+            "helping"
+          ]
+        },
+        {
+          "who": "adult",
+          "text": "Melt the butter in a big pot over medium. Cook the onion 3 minutes, then stir in the flour and garlic powder for 1 minute.",
+          "minutes": 4,
+          "hazard": "hot",
+          "safety": "Hot stove. Keep {kid} back from the stove."
+        },
+        {
+          "who": "adult",
+          "text": "Slowly whisk in the broth. Add the potatoes, cauliflower, salt and pepper and bring to a boil.",
+          "minutes": 3,
+          "hazard": "hot",
+          "safety": "Hot stove. Keep {kid} back from the stove."
+        },
+        {
+          "who": "adult",
+          "text": "Cover and simmer until the potatoes are soft when poked with a fork.",
+          "minutes": 10,
+          "timer_min": 10,
+          "hazard": "hot",
+          "safety": "Hot stove. Keep {kid} back from the stove."
+        },
+        {
+          "who": "adult",
+          "text": "Mash about half the potatoes and cauliflower right in the pot. Stir in the milk and warm 2 minutes; do not boil.",
+          "minutes": 3,
+          "hazard": "hot",
+          "safety": "Hot stove. Keep {kid} back from the stove."
+        },
+        {
+          "who": "adult",
+          "text": "Turn off the heat. Stir in the cheese and sour cream until melted. Top with bacon bits. Let little ones' bowls cool well.",
+          "minutes": 3,
+          "hazard": "hot",
+          "safety": "Hot food. Let it cool before {kid} touches it."
+        }
+      ],
+      "protein_swaps": [
+        {
+          "id": "loaded-baked-potato-soup-sneaky-cauliflower--greek-yogurt",
+          "type": "swap",
+          "replaces": "sour-cream",
+          "use": {
+            "key": "greek-yogurt",
+            "name": "plain Greek yogurt",
+            "qty": 0.5,
+            "unit": "cup",
+            "section": "dairy"
+          },
+          "optional": true,
+          "check_label": false,
+          "note": "Take the pot off the heat first, then stir it in so it stays smooth.",
+          "protein": {
+            "claim": "about +7 g protein for the whole recipe (about +1.7 g per serving)",
+            "g_per_recipe": 6.7,
+            "g_per_serving": 1.7,
+            "basis": "0.5 cup plain Greek yogurt (FDC 171304, 113.3 g) vs 0.5 cup reduced-fat sour cream (FDC 171256, 121 g)",
+            "fdc_ids": [
+              171304,
+              171256
+            ]
+          },
+          "contains": [
+            "dairy"
+          ]
+        }
+      ],
+      "filter": {
+        "tags": [
+          "pork",
+          "soups",
+          "one-pot",
+          "quick"
+        ],
+        "protein_g": 17,
+        "fiber_g": 3.5
+      },
+      "photo": {
+        "src": "photos/loaded-baked-potato-soup-sneaky-cauliflower.webp",
+        "alt": "Bowl of thick creamy potato soup topped with melted cheddar, bacon bits and a dollop of sour cream"
+      }
+    },
+    {
+      "id": "baked-huevos-rancheros-tortilla-wedges",
+      "title": "Baked Huevos Rancheros with Crispy Tortilla Wedges",
+      "kind": "family",
+      "effort": "easy",
+      "hands_on_min": 20,
+      "total_min": 35,
+      "serves": 4,
+      "tags": [
+        "eggs",
+        "beans",
+        "tortillas",
+        "peppers",
+        "spinach"
+      ],
+      "contains": [
+        "dairy",
+        "egg",
+        "gluten"
+      ],
+      "ingredients": [
+        {
+          "key": "refried-beans",
+          "name": "can of vegetarian refried beans",
+          "qty": 1,
+          "unit": "can",
+          "section": "pantry"
+        },
+        {
+          "key": "bell-pepper",
+          "name": "bell pepper",
+          "qty": 1,
+          "unit": "",
+          "section": "produce"
+        },
+        {
+          "key": "baby-spinach",
+          "name": "baby spinach",
+          "qty": 0.5,
+          "unit": "bag",
+          "section": "produce"
+        },
+        {
+          "key": "ground-cumin",
+          "name": "ground cumin",
+          "qty": 1,
+          "unit": "tsp",
+          "section": "pantry"
+        },
+        {
+          "key": "chili-powder",
+          "name": "chili powder",
+          "qty": 1,
+          "unit": "tsp",
+          "section": "pantry"
+        },
+        {
+          "key": "eggs",
+          "name": "eggs",
+          "qty": 8,
+          "unit": "",
+          "section": "dairy"
+        },
+        {
+          "key": "salsa",
+          "name": "mild salsa",
+          "qty": 0.5,
+          "unit": "jar",
+          "section": "pantry"
+        },
+        {
+          "key": "monterey-jack",
+          "name": "shredded Monterey Jack",
+          "qty": 1,
+          "unit": "cup",
+          "section": "dairy"
+        },
+        {
+          "key": "corn-tortillas",
+          "name": "corn tortillas (6-inch)",
+          "qty": 8,
+          "unit": "",
+          "section": "bakery",
+          "check_label": true
+        },
+        {
+          "key": "cooking-spray",
+          "name": "cooking spray",
+          "section": "pantry",
+          "staple": true
+        },
+        {
+          "key": "salt",
+          "name": "salt",
+          "section": "pantry",
+          "staple": true
+        }
+      ],
+      "steps": [
+        {
+          "who": "adult",
+          "text": "Heat the oven to 400°F and spray a 9x13 baking dish.",
+          "minutes": 2,
+          "hazard": "hot",
+          "safety": "Hot oven. Keep {kid} back from the oven."
+        },
+        {
+          "who": "adult",
+          "text": "Dice the pepper and chop the spinach small. Cut each tortilla into 6 wedges, spread on a baking sheet, spray and salt.",
+          "minutes": 7,
+          "hazard": "sharp",
+          "safety": "Sharp knife. {kid} stays at the table for this part."
+        },
+        {
+          "who": "adult",
+          "text": "Stir the pepper, spinach, cumin and chili powder into the refried beans.",
+          "minutes": 2
+        },
+        {
+          "who": "kid",
+          "text": "Spread the beans",
+          "how": [
+            "Spoon the bean mix into the cold dish",
+            "Spread it flat with the back of a spoon",
+            "Look at the swirls you made"
+          ],
+          "learns": [
+            "helping",
+            "senses"
+          ]
+        },
+        {
+          "who": "adult",
+          "text": "Make 8 dips in the beans and crack an egg into each. Spoon on salsa, sprinkle the cheese around, and slide in the dish and sheet.",
+          "minutes": 4,
+          "hazard": "hot",
+          "safety": "Hot oven. Keep {kid} back from the oven."
+        },
+        {
+          "who": "adult",
+          "text": "Bake. Take the wedges out at 8 minutes. Keep the dish in until whites and yolks are firm all the way through.",
+          "minutes": 14,
+          "timer_min": 14,
+          "hazard": "hot",
+          "safety": "Hot oven. Keep {kid} back from the oven."
+        },
+        {
+          "who": "adult",
+          "text": "Serve with the wedges. Mash the egg and beans, and break wedges small for little ones; let it cool.",
+          "minutes": 3,
+          "hazard": "hot",
+          "safety": "Hot food. Let it cool before {kid} touches it."
+        }
+      ],
+      "category": "fitness",
+      "protein_g_per_serving": 30,
+      "protein_note": "About 30 g protein per serving (4 servings), worked out from USDA FoodData Central values for these amounts.",
+      "protein_swaps": [
+        {
+          "id": "baked-huevos-rancheros-tortilla-wedges--greek-yogurt",
+          "type": "add",
+          "replaces": null,
+          "use": {
+            "key": "greek-yogurt",
+            "name": "plain Greek yogurt",
+            "qty": 0.5,
+            "unit": "cup",
+            "section": "dairy"
+          },
+          "optional": true,
+          "check_label": false,
+          "note": "Spoon it on top like sour cream.",
+          "protein": {
+            "claim": "about +10 g protein for the whole recipe (about +2.5 g per serving)",
+            "g_per_recipe": 10.2,
+            "g_per_serving": 2.5,
+            "basis": "adds 0.5 cup plain Greek yogurt (FDC 171304, 113.3 g)",
+            "fdc_ids": [
+              171304
+            ]
+          },
+          "contains": [
+            "dairy"
+          ]
+        }
+      ],
+      "filter": {
+        "tags": [
+          "high-protein",
+          "high-fiber",
+          "meatless",
+          "tacos-mexican",
+          "breakfast-for-dinner"
+        ],
+        "protein_g": 30,
+        "fiber_g": 10.4
+      },
+      "photo": {
+        "src": "photos/baked-huevos-rancheros-tortilla-wedges.webp",
+        "alt": "Baking dish of refried beans with baked eggs, salsa and melted cheese, with crispy tortilla wedges"
       }
     },
     {

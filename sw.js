@@ -1,6 +1,6 @@
 // Offline: app shell cached first (build plan section 12).
 // Bump CACHE on every content or code change. Older fc- caches are deleted on activate (other apps on the same origin are left alone).
-const CACHE = 'fc-v2-pub20';
+const CACHE = 'fc-v2-pub21';
 const ASSETS = [
   './',
   './css/app.css',
@@ -50,6 +50,7 @@ const ASSETS = [
   './photos/baked-chicken-bean-burritos-zucchini.webp',
   './photos/baked-chicken-parmesan-spaghetti.webp',
   './photos/baked-chicken-taquitos.webp',
+  './photos/baked-huevos-rancheros-tortilla-wedges.webp',
   './photos/baked-pizza-pinwheels.webp',
   './photos/baked-potato-bar.webp',
   './photos/baked-ravioli-meat-sauce-carrots.webp',
@@ -96,10 +97,12 @@ const ASSETS = [
   './photos/easy-beef-goulash-sneaky-zucchini.webp',
   './photos/easy-chicken-alfredo.webp',
   './photos/easy-white-bean-minestrone.webp',
+  './photos/egg-foo-young-veggie-patties-gravy.webp',
   './photos/fall-squash-mac.webp',
   './photos/french-bread-pizzas.webp',
   './photos/game-day-chili.webp',
   './photos/greek-lemon-chicken-orzo-plates.webp',
+  './photos/greek-lemon-chicken-rice-soup.webp',
   './photos/grilled-cheese-tomato-soup.webp',
   './photos/ham-and-cheese-sliders.webp',
   './photos/ham-and-pea-alfredo-bowties.webp',
@@ -117,6 +120,7 @@ const ASSETS = [
   './photos/kielbasa-pierogi-cabbage-skillet.webp',
   './photos/korean-style-beef-veggie-rice-bowls.webp',
   './photos/lasagna-roll-ups.webp',
+  './photos/loaded-baked-potato-soup-sneaky-cauliflower.webp',
   './photos/loaded-sheet-pan-nachos.webp',
   './photos/meatballs-and-butter-noodles.webp',
   './photos/mediterranean-chicken-chickpea-quinoa-bowls.webp',
@@ -147,6 +151,7 @@ const ASSETS = [
   './photos/sheet-pan-pizza.webp',
   './photos/sheet-pan-pork-tenderloin.webp',
   './photos/shepherds-pie.webp',
+  './photos/skillet-turkey-lasagna-sneaky-zucchini.webp',
   './photos/sloppy-joes.webp',
   './photos/sneaky-cauliflower-alfredo.webp',
   './photos/sneaky-veggie-meatball-subs.webp',
