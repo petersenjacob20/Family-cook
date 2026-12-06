@@ -50,6 +50,12 @@ export function shortMeta(r) {
   return `~${r.total_min} min · ${r.effort}`;
 }
 
+// The recipe's contains tags as one short line (the same words already stored on the recipe), or null if none.
+export function containsLine(r) {
+  const tags = (r && Array.isArray(r.contains)) ? r.contains.filter((t) => typeof t === 'string' && t.trim()) : [];
+  return tags.length ? 'Contains: ' + tags.join(', ') : null;
+}
+
 export function firstKidStep(r) {
   return (r.steps || []).find((s) => s.who === 'kid') || null;
 }

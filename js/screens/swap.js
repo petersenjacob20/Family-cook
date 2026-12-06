@@ -2,7 +2,7 @@ import { h, header, toastAction, append } from '../dom.js';
 import { weekOf, weekday, DAY_SHORT, isISODate } from '../dates.js';
 import { applySwap, restoreSwap, byId, nightFor } from '../planner.js';
 import { swapList, anywayList, chipsFor, applyFilters, countLine, rowProtein, hasFilters, resetFilters } from '../swaplist.js';
-import { shortMeta, firstKidStep, recipePhoto } from '../view.js';
+import { shortMeta, firstKidStep, recipePhoto, containsLine } from '../view.js';
 import { kidBadge } from '../people.js';
 
 // Search and chips are kept per night while the app is open, so Back and forth keeps them.
@@ -10,8 +10,9 @@ const filtersFor = new Map();
 let offScroll = null;
 
 // One row: the whole card is the tap target.
-function row(state, r, onPick) {
+export function row(state, r, onPick) {
   const protein = rowProtein(r);
+  const allergens = containsLine(r);
   // Text first in the DOM (the row's name starts with the title); CSS puts the 56x42 photo on the left.
   return h('button', { type: 'button', class: 'card swaprow', 'data-pick': r.id, onclick: () => onPick(r) },
     h('span', { class: 'rtext' },
@@ -19,6 +20,7 @@ function row(state, r, onPick) {
       h('span', { class: 'rmeta' },
         h('span', { text: shortMeta(r) + (r.kind === 'gameday' ? ' \u00b7 game-day' : '') }),
         firstKidStep(r) ? h('span', { class: 'badge', text: kidBadge(state) }) : null),
+      allergens ? h('span', { class: 'rmeta', 'data-contains': '', text: allergens }) : null,
       protein ? h('span', { class: 'rprotein', text: protein }) : null),
     recipePhoto(r, 'thumb rowthumb'));
 }
