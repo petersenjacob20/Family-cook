@@ -1416,7 +1416,7 @@
       "author": "Family Cook",
       "license": "original work, no third-party license",
       "license_url": null,
-      "changes": "Center-cropped to 4:3; resized to 720×540; converted to WebP; no metadata."
+      "changes": "Resized to 720×540; converted to WebP; no metadata."
     },
     {
       "id": "baked-chicken-taquitos",
@@ -1864,7 +1864,8 @@
           "qty": 1,
           "unit": "jar",
           "section": "pantry",
-          "optional": true
+          "optional": true,
+          "check_label": true
         }
       ],
       "steps": [
@@ -2429,7 +2430,8 @@
           "qty": 1,
           "unit": "jar",
           "section": "pantry",
-          "optional": true
+          "optional": true,
+          "check_label": true
         },
         {
           "key": "sour-cream",
@@ -6129,7 +6131,8 @@
           "name": "mild salsa",
           "qty": 1,
           "unit": "jar",
-          "section": "pantry"
+          "section": "pantry",
+          "check_label": true
         },
         {
           "key": "shredded-cheddar",
@@ -6366,7 +6369,8 @@
           "qty": 1,
           "unit": "jar",
           "section": "pantry",
-          "optional": true
+          "optional": true,
+          "check_label": true
         },
         {
           "key": "butter",
@@ -10230,7 +10234,8 @@
           "qty": 1,
           "unit": "jar",
           "section": "pantry",
-          "optional": true
+          "optional": true,
+          "check_label": true
         },
         {
           "key": "greek-yogurt",
@@ -10931,7 +10936,8 @@
           "qty": 1,
           "unit": "jar",
           "section": "pantry",
-          "optional": true
+          "optional": true,
+          "check_label": true
         },
         {
           "key": "greek-yogurt",
@@ -11614,7 +11620,8 @@
           "name": "mild salsa",
           "qty": 0.5,
           "unit": "jar",
-          "section": "pantry"
+          "section": "pantry",
+          "check_label": true
         },
         {
           "key": "greek-yogurt",
@@ -16490,7 +16497,8 @@
           "qty": 1,
           "unit": "jar",
           "section": "pantry",
-          "optional": true
+          "optional": true,
+          "check_label": true
         },
         {
           "key": "vegetable-or-canola-oil",
@@ -22560,7 +22568,8 @@
           "name": "mild salsa",
           "qty": 1,
           "unit": "jar",
-          "section": "pantry"
+          "section": "pantry",
+          "check_label": true
         }
       ],
       "steps": [
@@ -24827,7 +24836,8 @@
           "qty": 1,
           "unit": "jar",
           "section": "pantry",
-          "optional": true
+          "optional": true,
+          "check_label": true
         },
         {
           "key": "greek-yogurt",
@@ -26885,7 +26895,8 @@
           "name": "mild salsa",
           "qty": 0.5,
           "unit": "jar",
-          "section": "pantry"
+          "section": "pantry",
+          "check_label": true
         },
         {
           "key": "monterey-jack",
@@ -27024,7 +27035,7 @@
       },
       "photo": {
         "src": "photos/baked-huevos-rancheros-tortilla-wedges.webp",
-        "alt": "Baking dish of refried beans with baked eggs, salsa and melted cheese, with crispy tortilla wedges and cilantro"
+        "alt": "Baking dish of eight baked eggs set in beans with melted cheese, salsa and cilantro, and corn tortilla wedges on a sheet pan"
       }
     },
     {
@@ -27065,7 +27076,8 @@
           "name": "mild salsa",
           "qty": 1,
           "unit": "jar",
-          "section": "pantry"
+          "section": "pantry",
+          "check_label": true
         },
         {
           "key": "monterey-jack",
