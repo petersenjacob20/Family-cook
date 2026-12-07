@@ -6,7 +6,7 @@ import {
   SWAP_LABEL_LINE, proteinInfoLines, swapHeading, swapClaimText,
 } from '../grocery.js';
 import { shareWithFallback } from '../share.js';
-import { cap, recipePhoto } from '../view.js';
+import { cap, recipePhoto, containsLine } from '../view.js';
 
 function lineFor(ing) {
   if (ing.staple || ing.qty == null) return ing.name;
@@ -100,10 +100,12 @@ export function render(ctx, params) {
     const text = [`Shopping list: ${r.title}`, ...buy, ...(basics.length ? ['', `Check you have: ${basics.join(', ')}`] : [])].join('\n');
     shareWithFallback({ title: `Shopping list: ${r.title}`, text }, { toast, mount });
   };
+  const contains = containsLine(r);
   return [
     header('What you need', { back: '#/tonight' }),
     recipePhoto(r, 'hero'),
     h('p', { class: 'sub', text: `${r.title} · feeds ${r.serves}` }),
+    contains ? h('p', { class: 'sub', 'data-contains': '', text: contains }) : null,
     proteinInfo(r),
     // The toggle sits above the instruction so "Tap what you already have." stays right over the checklist.
     swaps.length ? drawToggle() : null,
