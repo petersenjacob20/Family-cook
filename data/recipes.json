@@ -22348,7 +22348,7 @@
       "effort": "fun",
       "hands_on_min": 20,
       "total_min": 60,
-      "serves": 2,
+      "serves": 4,
       "tags": [
         "wings",
         "chicken"
@@ -22486,7 +22486,7 @@
       "effort": "easy",
       "hands_on_min": 20,
       "total_min": 30,
-      "serves": 2,
+      "serves": 6,
       "tags": [
         "nachos",
         "beef",
@@ -22914,13 +22914,15 @@
       ],
       "filter": {
         "tags": [
+          "high-protein",
+          "high-fiber",
           "beef",
           "soups",
           "one-pot",
           "game-day"
         ],
-        "protein_g": null,
-        "fiber_g": null
+        "protein_g": 49,
+        "fiber_g": 12.7
       },
       "photo": {
         "src": "photos/game-day-chili.webp",
@@ -22934,7 +22936,7 @@
       "effort": "easy",
       "hands_on_min": 20,
       "total_min": 35,
-      "serves": 2,
+      "serves": 4,
       "tags": [
         "brats",
         "sausage"
@@ -23060,7 +23062,7 @@
       "effort": "easy",
       "hands_on_min": 15,
       "total_min": 35,
-      "serves": 2,
+      "serves": 4,
       "tags": [
         "pizza",
         "dip",
@@ -23175,7 +23177,7 @@
       "effort": "fun",
       "hands_on_min": 25,
       "total_min": 40,
-      "serves": 2,
+      "serves": 6,
       "tags": [
         "sliders",
         "beef",
@@ -23313,7 +23315,7 @@
       "effort": "easy",
       "hands_on_min": 15,
       "total_min": 35,
-      "serves": 2,
+      "serves": 4,
       "tags": [
         "dip",
         "chicken",
@@ -23468,7 +23470,7 @@
       "effort": "fun",
       "hands_on_min": 20,
       "total_min": 40,
-      "serves": 2,
+      "serves": 4,
       "tags": [
         "pizza",
         "pepperoni",
@@ -27046,7 +27048,7 @@
       "effort": "easy",
       "hands_on_min": 20,
       "total_min": 40,
-      "serves": 2,
+      "serves": 4,
       "tags": [
         "taquitos",
         "chicken",
@@ -27160,13 +27162,14 @@
       ],
       "filter": {
         "tags": [
+          "high-protein",
           "chicken",
           "tacos-mexican",
           "sheet-pan",
           "game-day"
         ],
-        "protein_g": null,
-        "fiber_g": null
+        "protein_g": 41,
+        "fiber_g": 5.5
       },
       "photo": {
         "src": "photos/baked-chicken-taquitos.webp",
@@ -27180,7 +27183,7 @@
       "effort": "easy",
       "hands_on_min": 15,
       "total_min": 35,
-      "serves": 2,
+      "serves": 6,
       "tags": [
         "sliders",
         "ham",
