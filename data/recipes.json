@@ -956,7 +956,7 @@
       "author": "Family Cook",
       "license": "original work, no third-party license",
       "license_url": null,
-      "changes": "Center-cropped to 4:3; resized to 720×540; converted to WebP; no metadata."
+      "changes": "Resized to 720×540; converted to WebP; no metadata."
     },
     {
       "id": "creamy-chicken-mushroom-egg-noodles",
@@ -1056,7 +1056,7 @@
       "author": "Family Cook",
       "license": "original work, no third-party license",
       "license_url": null,
-      "changes": "Center-cropped to 4:3; resized to 720×540; converted to WebP; no metadata."
+      "changes": "Resized to 720×540; converted to WebP; no metadata."
     },
     {
       "id": "broccoli-cheddar-soup-sneaky-cauliflower",
@@ -1106,7 +1106,7 @@
       "author": "Family Cook",
       "license": "original work, no third-party license",
       "license_url": null,
-      "changes": "Center-cropped to 4:3; resized to 720×540; converted to WebP; no metadata."
+      "changes": "Resized to 720×540; converted to WebP; no metadata."
     },
     {
       "id": "chicken-ramen-noodle-bowls",
@@ -4075,6 +4075,7 @@
         "noodles"
       ],
       "contains": [
+        "beef",
         "dairy",
         "egg",
         "gluten"
@@ -4082,7 +4083,7 @@
       "ingredients": [
         {
           "key": "frozen-meatballs",
-          "name": "frozen cooked meatballs",
+          "name": "frozen cooked beef meatballs",
           "qty": 1,
           "unit": "bag",
           "section": "frozen",
@@ -17363,7 +17364,7 @@
       },
       "photo": {
         "src": "photos/easy-white-bean-minestrone.webp",
-        "alt": "Bowl of minestrone with pasta, white beans, zucchini, carrot, spinach and Parmesan"
+        "alt": "Bowl of minestrone with ditalini, white beans, zucchini, carrot, spinach and Parmesan"
       }
     },
     {
@@ -19548,7 +19549,7 @@
       },
       "photo": {
         "src": "photos/pizza-chicken-bake-roasted-broccoli.webp",
-        "alt": "Baking dish of chicken under red sauce and melted mozzarella with roasted broccoli"
+        "alt": "Baking dish of chicken under red sauce, melted mozzarella and pepperoni, with roasted broccoli"
       }
     },
     {
@@ -20647,7 +20648,7 @@
       },
       "photo": {
         "src": "photos/honey-mustard-chicken-sweet-potato-fries.webp",
-        "alt": "Sheet pan of glazed chicken thighs, sweet potato fries and green beans with a small dip bowl"
+        "alt": "Sheet pan of glazed boneless chicken thighs, roasted sweet potato fries and green beans with a small dip bowl"
       }
     },
     {
