@@ -1419,6 +1419,66 @@
       "changes": "Resized to 720×540; converted to WebP; no metadata."
     },
     {
+      "id": "garlic-butter-steak-bites-potatoes-green-beans",
+      "title": "Garlic Butter Steak Bites with Baby Potatoes and Green Beans",
+      "source": "original image generated for Family Cook (no third-party source)",
+      "source_url": null,
+      "author": "Family Cook",
+      "license": "original work, no third-party license",
+      "license_url": null,
+      "changes": "Resized to 720×540; converted to WebP; no metadata."
+    },
+    {
+      "id": "cheesy-chicken-spaghetti-bake-sneaky-peppers",
+      "title": "Cheesy Chicken Spaghetti Bake with Sneaky Peppers",
+      "source": "original image generated for Family Cook (no third-party source)",
+      "source_url": null,
+      "author": "Family Cook",
+      "license": "original work, no third-party license",
+      "license_url": null,
+      "changes": "Resized to 720×540; converted to WebP; no metadata."
+    },
+    {
+      "id": "creamy-italian-sausage-potato-spinach-soup",
+      "title": "Creamy Italian Sausage, Potato and Spinach Soup",
+      "source": "original image generated for Family Cook (no third-party source)",
+      "source_url": null,
+      "author": "Family Cook",
+      "license": "original work, no third-party license",
+      "license_url": null,
+      "changes": "Resized to 720×540; converted to WebP; no metadata."
+    },
+    {
+      "id": "sheet-pan-chicken-cordon-bleu-broccoli",
+      "title": "Sheet-Pan Chicken Cordon Bleu with Roasted Broccoli",
+      "source": "original image generated for Family Cook (no third-party source)",
+      "source_url": null,
+      "author": "Family Cook",
+      "license": "original work, no third-party license",
+      "license_url": null,
+      "changes": "Resized to 720×540; converted to WebP; no metadata."
+    },
+    {
+      "id": "chicken-alfredo-calzones-sneaky-spinach",
+      "title": "Chicken Alfredo Calzones with Sneaky Spinach",
+      "source": "original image generated for Family Cook (no third-party source)",
+      "source_url": null,
+      "author": "Family Cook",
+      "license": "original work, no third-party license",
+      "license_url": null,
+      "changes": "Resized to 720×540; converted to WebP; no metadata."
+    },
+    {
+      "id": "ham-egg-cheese-breakfast-pizza-sneaky-peppers",
+      "title": "Ham, Egg and Cheese Breakfast Pizza with Sneaky Peppers",
+      "source": "original image generated for Family Cook (no third-party source)",
+      "source_url": null,
+      "author": "Family Cook",
+      "license": "original work, no third-party license",
+      "license_url": null,
+      "changes": "Resized to 720×540; converted to WebP; no metadata."
+    },
+    {
       "id": "baked-chicken-taquitos",
       "title": "Baked Chicken Taquitos with Ranch",
       "source": "Wikimedia Commons",
@@ -2623,7 +2683,8 @@
           "name": "spaghetti",
           "qty": 1,
           "unit": "box",
-          "section": "pantry"
+          "section": "pantry",
+          "check_label": true
         },
         {
           "key": "ground-beef",
@@ -27039,6 +27100,1119 @@
       "photo": {
         "src": "photos/baked-huevos-rancheros-tortilla-wedges.webp",
         "alt": "Baking dish of eight baked eggs set in beans with melted cheese, salsa and cilantro, and corn tortilla wedges on a sheet pan"
+      }
+    },
+    {
+      "id": "garlic-butter-steak-bites-potatoes-green-beans",
+      "title": "Garlic Butter Steak Bites with Baby Potatoes and Green Beans",
+      "kind": "family",
+      "effort": "easy",
+      "hands_on_min": 22,
+      "total_min": 30,
+      "serves": 4,
+      "tags": [
+        "beef",
+        "steak",
+        "potatoes",
+        "green beans",
+        "skillet"
+      ],
+      "contains": [
+        "beef",
+        "dairy"
+      ],
+      "ingredients": [
+        {
+          "key": "sirloin-steak",
+          "name": "top sirloin steak",
+          "qty": 1.5,
+          "unit": "lb",
+          "section": "meat"
+        },
+        {
+          "key": "baby-potatoes",
+          "name": "baby potatoes",
+          "qty": 1.5,
+          "unit": "lb",
+          "section": "produce"
+        },
+        {
+          "key": "green-beans",
+          "name": "fresh green beans",
+          "qty": 1,
+          "unit": "lb",
+          "section": "produce"
+        },
+        {
+          "key": "parmesan",
+          "name": "grated Parmesan",
+          "qty": 0.25,
+          "unit": "cup",
+          "section": "dairy",
+          "optional": true
+        },
+        {
+          "key": "butter",
+          "name": "butter",
+          "section": "pantry",
+          "staple": true
+        },
+        {
+          "key": "olive-oil",
+          "name": "olive oil",
+          "section": "pantry",
+          "staple": true
+        },
+        {
+          "key": "garlic-powder",
+          "name": "garlic powder",
+          "section": "pantry",
+          "staple": true
+        },
+        {
+          "key": "salt",
+          "name": "salt",
+          "section": "pantry",
+          "staple": true
+        },
+        {
+          "key": "pepper",
+          "name": "pepper",
+          "section": "pantry",
+          "staple": true
+        }
+      ],
+      "steps": [
+        {
+          "who": "adult",
+          "text": "Cut the potatoes in half. Microwave them in a covered bowl with a splash of water for 8 minutes, until a fork slides in.",
+          "minutes": 8,
+          "timer_min": 8,
+          "hazard": "sharp",
+          "safety": "Sharp knife. {kid} stays at the table for this part."
+        },
+        {
+          "who": "kid",
+          "text": "Snap the green beans",
+          "how": [
+            "Hold one bean with both hands",
+            "Snap off the little stem end",
+            "Drop the beans in the bowl and count them"
+          ],
+          "learns": [
+            "counting",
+            "helping"
+          ]
+        },
+        {
+          "who": "adult",
+          "text": "Pat the steak dry and cut it into 1-inch cubes. Season with salt, pepper and garlic powder.",
+          "minutes": 4,
+          "hazard": "sharp",
+          "safety": "Sharp knife. {kid} stays at the table for this part."
+        },
+        {
+          "who": "adult",
+          "text": "Heat a little oil in a big skillet over medium-high. Brown the potatoes cut side down, about 4 minutes. Move them to a plate.",
+          "minutes": 4,
+          "timer_min": 4,
+          "hazard": "hot",
+          "safety": "Hot stove. Keep {kid} back from the stove."
+        },
+        {
+          "who": "adult",
+          "text": "Add the green beans and 2 tbsp water. Cover and cook until bright and tender, about 5 minutes. Move them to the plate.",
+          "minutes": 5,
+          "timer_min": 5,
+          "hazard": "hot",
+          "safety": "Hot stove. Keep {kid} back from the stove."
+        },
+        {
+          "who": "adult",
+          "text": "Sear the steak in one layer, 2 to 3 minutes per side, until 145°F inside. Do two batches if the pan is crowded.",
+          "minutes": 6,
+          "timer_min": 6,
+          "hazard": "hot",
+          "safety": "Hot stove. Keep {kid} back from the stove."
+        },
+        {
+          "who": "adult",
+          "text": "Turn the heat to low. Add 3 tbsp butter and a pinch of garlic powder, then the potatoes and beans. Toss until shiny.",
+          "minutes": 2,
+          "hazard": "hot",
+          "safety": "Hot stove. Keep {kid} back from the stove."
+        },
+        {
+          "who": "adult",
+          "text": "Top with Parmesan. Cut steak into thin, tiny pieces and potatoes into small bites for little ones. Let it cool a bit.",
+          "minutes": 2,
+          "hazard": "hot",
+          "safety": "Hot food. Let it cool before {kid} touches it."
+        }
+      ],
+      "category": "fitness",
+      "protein_g_per_serving": 40,
+      "protein_note": "About 40 g protein per serving (4 servings), worked out from USDA FoodData Central values for these amounts.",
+      "filter": {
+        "tags": [
+          "high-protein",
+          "high-fiber",
+          "beef",
+          "one-pot",
+          "quick"
+        ],
+        "protein_g": 40,
+        "fiber_g": 6.0
+      },
+      "photo": {
+        "src": "photos/garlic-butter-steak-bites-potatoes-green-beans.webp",
+        "alt": "Skillet of seared steak cubes with golden halved baby potatoes and green beans in garlic butter"
+      }
+    },
+    {
+      "id": "cheesy-chicken-spaghetti-bake-sneaky-peppers",
+      "title": "Cheesy Chicken Spaghetti Bake with Sneaky Peppers",
+      "kind": "family",
+      "effort": "easy",
+      "hands_on_min": 25,
+      "total_min": 40,
+      "serves": 4,
+      "tags": [
+        "chicken",
+        "pasta",
+        "spaghetti",
+        "cheddar",
+        "peppers"
+      ],
+      "contains": [
+        "chicken",
+        "dairy",
+        "gluten"
+      ],
+      "ingredients": [
+        {
+          "key": "cooked-chicken",
+          "name": "cooked chicken (a store rotisserie chicken works)",
+          "qty": 2,
+          "unit": "cup",
+          "section": "meat"
+        },
+        {
+          "key": "spaghetti",
+          "name": "spaghetti",
+          "qty": 0.5,
+          "unit": "box",
+          "section": "pantry",
+          "check_label": true
+        },
+        {
+          "key": "diced-tomatoes",
+          "name": "can of diced tomatoes",
+          "qty": 1,
+          "unit": "can",
+          "section": "pantry"
+        },
+        {
+          "key": "bell-pepper",
+          "name": "bell pepper",
+          "qty": 1,
+          "unit": "",
+          "section": "produce"
+        },
+        {
+          "key": "onion",
+          "name": "yellow onion",
+          "qty": 0.5,
+          "unit": "",
+          "section": "produce"
+        },
+        {
+          "key": "cream-cheese",
+          "name": "cream cheese (8 oz block)",
+          "qty": 0.5,
+          "unit": "pkg",
+          "section": "dairy"
+        },
+        {
+          "key": "shredded-cheddar",
+          "name": "shredded cheddar",
+          "qty": 1.5,
+          "unit": "cup",
+          "section": "dairy"
+        },
+        {
+          "key": "chicken-broth",
+          "name": "chicken broth (32 oz carton)",
+          "qty": 0.25,
+          "unit": "box",
+          "section": "pantry",
+          "check_label": true
+        },
+        {
+          "key": "paprika",
+          "name": "paprika",
+          "qty": 1,
+          "unit": "tsp",
+          "section": "pantry"
+        },
+        {
+          "key": "olive-oil",
+          "name": "olive oil",
+          "section": "pantry",
+          "staple": true
+        },
+        {
+          "key": "cooking-spray",
+          "name": "cooking spray",
+          "section": "pantry",
+          "staple": true
+        },
+        {
+          "key": "garlic-powder",
+          "name": "garlic powder",
+          "section": "pantry",
+          "staple": true
+        },
+        {
+          "key": "salt",
+          "name": "salt",
+          "section": "pantry",
+          "staple": true
+        }
+      ],
+      "steps": [
+        {
+          "who": "adult",
+          "text": "Heat the oven to 425°F and spray a 9x13 baking dish. Bring a big pot of salted water to a boil.",
+          "minutes": 2,
+          "hazard": "hot",
+          "safety": "Hot water. Keep {kid} back from the stove."
+        },
+        {
+          "who": "adult",
+          "text": "Dice the bell pepper and onion very small so they melt into the sauce. Chop the chicken into small bits.",
+          "minutes": 4,
+          "hazard": "sharp",
+          "safety": "Sharp knife. {kid} stays at the table for this part."
+        },
+        {
+          "who": "kid",
+          "text": "Break the spaghetti",
+          "how": [
+            "Hold a small bundle of spaghetti with both hands",
+            "Snap it in half over a big bowl",
+            "Hand the bowl to your grown-up"
+          ],
+          "learns": [
+            "helping",
+            "following-directions"
+          ]
+        },
+        {
+          "who": "adult",
+          "text": "Cook the spaghetti 2 minutes less than the box says, then drain it and set it aside.",
+          "minutes": 8,
+          "timer_min": 8,
+          "hazard": "hot",
+          "safety": "Hot water. Keep {kid} back from the stove."
+        },
+        {
+          "who": "adult",
+          "text": "In the empty pot, cook the pepper and onion in a little oil over medium until soft, about 4 minutes.",
+          "minutes": 4,
+          "timer_min": 4,
+          "hazard": "hot",
+          "safety": "Hot stove. Keep {kid} back from the stove."
+        },
+        {
+          "who": "adult",
+          "text": "Stir in the tomatoes, 1 cup broth, cream cheese in chunks, paprika, garlic powder and salt until creamy. Add the chicken.",
+          "minutes": 3,
+          "hazard": "hot",
+          "safety": "Hot stove. Keep {kid} back from the stove."
+        },
+        {
+          "who": "adult",
+          "text": "Toss in the spaghetti and 1 cup cheddar. Spread it in the dish and top with the rest of the cheddar.",
+          "minutes": 2,
+          "hazard": "hot",
+          "safety": "Hot stove. Keep {kid} back from the stove."
+        },
+        {
+          "who": "adult",
+          "text": "Bake until the cheese melts and the edges bubble, about 12 minutes.",
+          "minutes": 12,
+          "timer_min": 12,
+          "hazard": "hot",
+          "safety": "Hot oven. Keep {kid} back while the door is open."
+        },
+        {
+          "who": "adult",
+          "text": "Let it rest 3 minutes. Cut the noodles into short pieces for little ones and let it cool a bit.",
+          "minutes": 3,
+          "hazard": "hot",
+          "safety": "Hot food. Let it cool before {kid} touches it."
+        }
+      ],
+      "category": "fitness",
+      "protein_g_per_serving": 41,
+      "protein_note": "About 41 g protein per serving (4 servings), worked out from USDA FoodData Central values for these amounts.",
+      "protein_swaps": [
+        {
+          "id": "cheesy-chicken-spaghetti-bake-sneaky-peppers--whole-wheat-spaghetti",
+          "type": "swap",
+          "replaces": "spaghetti",
+          "use": {
+            "key": "whole-wheat-spaghetti",
+            "name": "whole-wheat spaghetti",
+            "qty": 0.5,
+            "unit": "box",
+            "section": "pantry"
+          },
+          "optional": true,
+          "check_label": true,
+          "note": "Same amount. Taste a strand a minute early; it can need a little longer.",
+          "protein": {
+            "claim": "about +2 g protein for the whole recipe (about +0.5 g per serving)",
+            "g_per_recipe": 1.9,
+            "g_per_serving": 0.5,
+            "basis": "0.5 box whole-wheat spaghetti (FDC 169738, 226.8 g) vs 0.5 box enriched spaghetti (FDC 169736, 226.8 g)",
+            "fdc_ids": [
+              169738,
+              169736
+            ]
+          },
+          "contains": [
+            "gluten"
+          ]
+        }
+      ],
+      "filter": {
+        "tags": [
+          "high-protein",
+          "chicken",
+          "pasta"
+        ],
+        "protein_g": 41,
+        "fiber_g": 4.8
+      },
+      "photo": {
+        "src": "photos/cheesy-chicken-spaghetti-bake-sneaky-peppers.webp",
+        "alt": "Baking dish of cheesy baked spaghetti with chicken, tomatoes and tiny pepper bits under melted cheddar"
+      }
+    },
+    {
+      "id": "creamy-italian-sausage-potato-spinach-soup",
+      "title": "Creamy Italian Sausage, Potato and Spinach Soup",
+      "kind": "family",
+      "effort": "easy",
+      "hands_on_min": 18,
+      "total_min": 30,
+      "serves": 4,
+      "tags": [
+        "pork",
+        "sausage",
+        "soup",
+        "potatoes",
+        "spinach"
+      ],
+      "contains": [
+        "chicken",
+        "dairy",
+        "pork"
+      ],
+      "ingredients": [
+        {
+          "key": "italian-sausage",
+          "name": "Italian sausage",
+          "qty": 1,
+          "unit": "lb",
+          "section": "meat"
+        },
+        {
+          "key": "russet-potatoes",
+          "name": "russet potatoes",
+          "qty": 3,
+          "unit": "",
+          "section": "produce"
+        },
+        {
+          "key": "onion",
+          "name": "yellow onion",
+          "qty": 1,
+          "unit": "",
+          "section": "produce"
+        },
+        {
+          "key": "shredded-carrots",
+          "name": "shredded carrots",
+          "qty": 1,
+          "unit": "cup",
+          "section": "produce"
+        },
+        {
+          "key": "chicken-broth",
+          "name": "chicken broth (32 oz carton)",
+          "qty": 1,
+          "unit": "box",
+          "section": "pantry",
+          "check_label": true
+        },
+        {
+          "key": "cream-cheese",
+          "name": "cream cheese (8 oz block)",
+          "qty": 0.5,
+          "unit": "pkg",
+          "section": "dairy"
+        },
+        {
+          "key": "milk",
+          "name": "milk",
+          "qty": 1,
+          "unit": "cup",
+          "section": "dairy"
+        },
+        {
+          "key": "baby-spinach",
+          "name": "baby spinach",
+          "qty": 0.5,
+          "unit": "bag",
+          "section": "produce"
+        },
+        {
+          "key": "italian-seasoning",
+          "name": "Italian seasoning",
+          "qty": 1,
+          "unit": "tsp",
+          "section": "pantry"
+        },
+        {
+          "key": "parmesan",
+          "name": "grated Parmesan",
+          "qty": 0.25,
+          "unit": "cup",
+          "section": "dairy",
+          "optional": true
+        },
+        {
+          "key": "garlic-powder",
+          "name": "garlic powder",
+          "section": "pantry",
+          "staple": true
+        },
+        {
+          "key": "salt",
+          "name": "salt",
+          "section": "pantry",
+          "staple": true
+        },
+        {
+          "key": "pepper",
+          "name": "pepper",
+          "section": "pantry",
+          "staple": true
+        }
+      ],
+      "steps": [
+        {
+          "who": "adult",
+          "text": "Peel the potatoes and dice them into small 1/2-inch cubes. Dice the onion small.",
+          "minutes": 6,
+          "hazard": "sharp",
+          "safety": "Sharp knife. {kid} stays at the table for this part."
+        },
+        {
+          "who": "kid",
+          "text": "Tear the spinach",
+          "how": [
+            "Grab a small handful of spinach",
+            "Tear each leaf into little pieces",
+            "Drop the pieces in the bowl"
+          ],
+          "learns": [
+            "senses",
+            "helping"
+          ]
+        },
+        {
+          "who": "adult",
+          "text": "Squeeze the sausage out of its casings into a big pot (mild works best). Cook over medium-high in tiny crumbles to 160°F.",
+          "minutes": 6,
+          "timer_min": 6,
+          "hazard": "hot",
+          "safety": "Hot stove. Keep {kid} back from the stove."
+        },
+        {
+          "who": "adult",
+          "text": "Add the onion and carrots and cook 2 minutes. Add the potatoes, broth, Italian seasoning and garlic powder. Bring to a boil.",
+          "minutes": 4,
+          "hazard": "hot",
+          "safety": "Hot stove. Keep {kid} back from the stove."
+        },
+        {
+          "who": "adult",
+          "text": "Turn the heat down, cover and simmer until the potatoes are soft, about 10 minutes.",
+          "minutes": 10,
+          "timer_min": 10,
+          "hazard": "hot",
+          "safety": "Hot stove. Keep {kid} back from the stove."
+        },
+        {
+          "who": "adult",
+          "text": "Stir in the cream cheese in small chunks until melted. Add the milk and spinach and heat 2 minutes without boiling.",
+          "minutes": 3,
+          "timer_min": 2,
+          "hazard": "hot",
+          "safety": "Hot stove. Keep {kid} back from the stove."
+        },
+        {
+          "who": "adult",
+          "text": "Taste for salt and pepper. Top with Parmesan. Let bowls cool before little ones dig in.",
+          "minutes": 2,
+          "hazard": "hot",
+          "safety": "Hot food. Let it cool before {kid} touches it."
+        }
+      ],
+      "protein_swaps": [
+        {
+          "id": "creamy-italian-sausage-potato-spinach-soup--white-beans",
+          "type": "add",
+          "replaces": null,
+          "use": {
+            "key": "white-beans",
+            "name": "can of white beans",
+            "qty": 1,
+            "unit": "can",
+            "section": "pantry"
+          },
+          "optional": true,
+          "check_label": false,
+          "note": "Drain and rinse, then stir in with the potatoes. Smash a few for little ones.",
+          "protein": {
+            "claim": "more protein",
+            "g_per_recipe": null,
+            "g_per_serving": null,
+            "basis": "packaged or canned item; protein varies by product, so no number is given (compare labels)",
+            "fdc_ids": []
+          },
+          "contains": []
+        }
+      ],
+      "filter": {
+        "tags": [
+          "pork",
+          "soups",
+          "one-pot",
+          "quick"
+        ],
+        "protein_g": 26,
+        "fiber_g": 3.7
+      },
+      "photo": {
+        "src": "photos/creamy-italian-sausage-potato-spinach-soup.webp",
+        "alt": "Bowl of creamy soup with potato cubes, crumbled sausage, carrots and wilted spinach, topped with Parmesan"
+      }
+    },
+    {
+      "id": "sheet-pan-chicken-cordon-bleu-broccoli",
+      "title": "Sheet-Pan Chicken Cordon Bleu with Roasted Broccoli",
+      "kind": "family",
+      "effort": "easy",
+      "hands_on_min": 15,
+      "total_min": 30,
+      "serves": 4,
+      "tags": [
+        "chicken",
+        "ham",
+        "swiss",
+        "broccoli",
+        "sheet pan"
+      ],
+      "contains": [
+        "chicken",
+        "dairy",
+        "gluten",
+        "pork"
+      ],
+      "ingredients": [
+        {
+          "key": "chicken-breast",
+          "name": "boneless chicken breasts",
+          "qty": 1.5,
+          "unit": "lb",
+          "section": "meat"
+        },
+        {
+          "key": "deli-ham",
+          "name": "sliced deli ham",
+          "qty": 0.25,
+          "unit": "lb",
+          "section": "meat"
+        },
+        {
+          "key": "swiss-cheese",
+          "name": "Swiss cheese slices",
+          "qty": 4,
+          "unit": "slice",
+          "section": "dairy"
+        },
+        {
+          "key": "panko",
+          "name": "panko bread crumbs",
+          "qty": 0.5,
+          "unit": "cup",
+          "section": "pantry",
+          "check_label": true
+        },
+        {
+          "key": "yellow-mustard",
+          "name": "yellow mustard",
+          "qty": 1,
+          "unit": "tbsp",
+          "section": "pantry"
+        },
+        {
+          "key": "frozen-broccoli",
+          "name": "frozen broccoli",
+          "qty": 1,
+          "unit": "bag",
+          "section": "frozen"
+        },
+        {
+          "key": "butter",
+          "name": "butter",
+          "section": "pantry",
+          "staple": true
+        },
+        {
+          "key": "olive-oil",
+          "name": "olive oil",
+          "section": "pantry",
+          "staple": true
+        },
+        {
+          "key": "cooking-spray",
+          "name": "cooking spray",
+          "section": "pantry",
+          "staple": true
+        },
+        {
+          "key": "garlic-powder",
+          "name": "garlic powder",
+          "section": "pantry",
+          "staple": true
+        },
+        {
+          "key": "salt",
+          "name": "salt",
+          "section": "pantry",
+          "staple": true
+        },
+        {
+          "key": "pepper",
+          "name": "pepper",
+          "section": "pantry",
+          "staple": true
+        }
+      ],
+      "steps": [
+        {
+          "who": "adult",
+          "text": "Heat the oven to 425°F. Spray a big sheet pan.",
+          "minutes": 2,
+          "hazard": "hot",
+          "safety": "Hot oven. Keep {kid} back while the door is open."
+        },
+        {
+          "who": "adult",
+          "text": "Slice each chicken breast in half sideways to make thin cutlets. Season with salt, pepper and garlic powder.",
+          "minutes": 5,
+          "hazard": "sharp",
+          "safety": "Sharp knife. {kid} stays at the table for this part."
+        },
+        {
+          "who": "kid",
+          "text": "Mix the crunchy crumbs",
+          "how": [
+            "Pour the crumbs into a bowl",
+            "Add the cooled melted butter",
+            "Stir until it looks like wet sand"
+          ],
+          "learns": [
+            "senses",
+            "following-directions"
+          ]
+        },
+        {
+          "who": "adult",
+          "text": "Lay the cutlets on half the pan. Brush with mustard, top each with ham and half a Swiss slice, then press on the crumbs.",
+          "minutes": 4
+        },
+        {
+          "who": "adult",
+          "text": "Spread the broccoli on the other half of the pan and toss it with a little oil and salt.",
+          "minutes": 1
+        },
+        {
+          "who": "adult",
+          "text": "Bake until the crumbs are golden and the chicken is 165°F inside, about 15 minutes.",
+          "minutes": 15,
+          "timer_min": 15,
+          "hazard": "hot",
+          "safety": "Hot oven. Keep {kid} back while the door is open."
+        },
+        {
+          "who": "adult",
+          "text": "Cut the chicken into small bites and the broccoli into little trees for little ones. Let it cool a bit.",
+          "minutes": 2,
+          "hazard": "hot",
+          "safety": "Hot food. Let it cool before {kid} touches it."
+        }
+      ],
+      "category": "fitness",
+      "protein_g_per_serving": 54,
+      "protein_note": "About 54 g protein per serving (4 servings), worked out from USDA FoodData Central values for these amounts.",
+      "filter": {
+        "tags": [
+          "high-protein",
+          "chicken",
+          "pork",
+          "sheet-pan",
+          "quick"
+        ],
+        "protein_g": 54,
+        "fiber_g": 3.3
+      },
+      "photo": {
+        "src": "photos/sheet-pan-chicken-cordon-bleu-broccoli.webp",
+        "alt": "Sheet pan of golden crumb-topped chicken cutlets with ham and melted Swiss cheese next to roasted broccoli"
+      }
+    },
+    {
+      "id": "chicken-alfredo-calzones-sneaky-spinach",
+      "title": "Chicken Alfredo Calzones with Sneaky Spinach",
+      "kind": "family",
+      "effort": "easy",
+      "hands_on_min": 20,
+      "total_min": 35,
+      "serves": 4,
+      "tags": [
+        "chicken",
+        "alfredo",
+        "calzones",
+        "spinach",
+        "mozzarella"
+      ],
+      "contains": [
+        "chicken",
+        "dairy",
+        "gluten"
+      ],
+      "ingredients": [
+        {
+          "key": "pizza-dough",
+          "name": "ready-made pizza dough",
+          "qty": 1,
+          "unit": "pkg",
+          "section": "bakery",
+          "check_label": true
+        },
+        {
+          "key": "cooked-chicken",
+          "name": "cooked chicken (a store rotisserie chicken works)",
+          "qty": 1.5,
+          "unit": "cup",
+          "section": "meat"
+        },
+        {
+          "key": "alfredo-sauce",
+          "name": "jar of Alfredo sauce",
+          "qty": 1,
+          "unit": "jar",
+          "section": "pantry",
+          "check_label": true
+        },
+        {
+          "key": "baby-spinach",
+          "name": "baby spinach",
+          "qty": 0.5,
+          "unit": "bag",
+          "section": "produce"
+        },
+        {
+          "key": "shredded-mozzarella",
+          "name": "shredded mozzarella",
+          "qty": 1.5,
+          "unit": "cup",
+          "section": "dairy"
+        },
+        {
+          "key": "italian-seasoning",
+          "name": "Italian seasoning",
+          "qty": 1,
+          "unit": "tsp",
+          "section": "pantry"
+        },
+        {
+          "key": "flour",
+          "name": "flour",
+          "section": "pantry",
+          "staple": true
+        },
+        {
+          "key": "cooking-spray",
+          "name": "cooking spray",
+          "section": "pantry",
+          "staple": true
+        }
+      ],
+      "steps": [
+        {
+          "who": "adult",
+          "text": "Heat the oven to 425°F and spray a sheet pan. Let the dough sit on the counter while you prep.",
+          "minutes": 2,
+          "hazard": "hot",
+          "safety": "Hot oven. Keep {kid} back while the door is open."
+        },
+        {
+          "who": "adult",
+          "text": "Chop the spinach and the chicken into small bits.",
+          "minutes": 4,
+          "hazard": "sharp",
+          "safety": "Sharp knife. {kid} stays at the table for this part."
+        },
+        {
+          "who": "adult",
+          "text": "In a bowl, mix the chicken, spinach, half the Alfredo sauce, the mozzarella and Italian seasoning.",
+          "minutes": 2
+        },
+        {
+          "who": "adult",
+          "text": "Cut the dough into 4 pieces on a lightly floured counter.",
+          "minutes": 1,
+          "hazard": "sharp",
+          "safety": "Sharp knife. {kid} stays at the table for this part."
+        },
+        {
+          "who": "kid",
+          "text": "Pat out the dough",
+          "how": [
+            "Sprinkle a little flour on the counter",
+            "Press a dough ball flat with your palms",
+            "Make it round like a plate"
+          ],
+          "learns": [
+            "shapes",
+            "senses"
+          ]
+        },
+        {
+          "who": "adult",
+          "text": "Spoon filling onto half of each circle, leaving an edge. Fold over and press the edges shut with a fork.",
+          "minutes": 4
+        },
+        {
+          "who": "adult",
+          "text": "Move them to the pan and poke 2 small slits in each top. Bake until deep golden, 13 to 15 minutes.",
+          "minutes": 15,
+          "timer_min": 13,
+          "hazard": "hot",
+          "safety": "Hot oven. Keep {kid} back while the door is open."
+        },
+        {
+          "who": "adult",
+          "text": "Cool 5 minutes; the filling stays very hot. Cut into strips for little ones. Warm the rest of the sauce for dipping.",
+          "minutes": 5,
+          "hazard": "hot",
+          "safety": "Hot food. Let it cool before {kid} touches it."
+        }
+      ],
+      "filter": {
+        "tags": [
+          "chicken"
+        ],
+        "protein_g": null,
+        "fiber_g": null
+      },
+      "photo": {
+        "src": "photos/chicken-alfredo-calzones-sneaky-spinach.webp",
+        "alt": "Four golden baked calzones on a sheet pan, one cut open to show chicken, spinach and melted cheese"
+      }
+    },
+    {
+      "id": "ham-egg-cheese-breakfast-pizza-sneaky-peppers",
+      "title": "Ham, Egg and Cheese Breakfast Pizza with Sneaky Peppers",
+      "kind": "family",
+      "effort": "easy",
+      "hands_on_min": 20,
+      "total_min": 30,
+      "serves": 4,
+      "tags": [
+        "eggs",
+        "ham",
+        "pizza",
+        "cheddar",
+        "peppers"
+      ],
+      "contains": [
+        "dairy",
+        "egg",
+        "gluten",
+        "pork"
+      ],
+      "ingredients": [
+        {
+          "key": "pizza-dough",
+          "name": "ready-made pizza dough",
+          "qty": 1,
+          "unit": "pkg",
+          "section": "bakery",
+          "check_label": true
+        },
+        {
+          "key": "eggs",
+          "name": "eggs",
+          "qty": 6,
+          "unit": "",
+          "section": "dairy"
+        },
+        {
+          "key": "milk",
+          "name": "milk",
+          "qty": 0.25,
+          "unit": "cup",
+          "section": "dairy"
+        },
+        {
+          "key": "diced-ham",
+          "name": "diced cooked ham",
+          "qty": 8,
+          "unit": "oz",
+          "section": "meat"
+        },
+        {
+          "key": "bell-pepper",
+          "name": "bell pepper",
+          "qty": 1,
+          "unit": "",
+          "section": "produce"
+        },
+        {
+          "key": "shredded-cheddar",
+          "name": "shredded cheddar",
+          "qty": 1.5,
+          "unit": "cup",
+          "section": "dairy"
+        },
+        {
+          "key": "butter",
+          "name": "butter",
+          "section": "pantry",
+          "staple": true
+        },
+        {
+          "key": "flour",
+          "name": "flour",
+          "section": "pantry",
+          "staple": true
+        },
+        {
+          "key": "cooking-spray",
+          "name": "cooking spray",
+          "section": "pantry",
+          "staple": true
+        },
+        {
+          "key": "salt",
+          "name": "salt",
+          "section": "pantry",
+          "staple": true
+        },
+        {
+          "key": "pepper",
+          "name": "pepper",
+          "section": "pantry",
+          "staple": true
+        }
+      ],
+      "steps": [
+        {
+          "who": "adult",
+          "text": "Heat the oven to 450°F. Spray a sheet pan. Press the dough out on it to about 12 inches, using a little flour.",
+          "minutes": 4,
+          "hazard": "hot",
+          "safety": "Hot oven. Keep {kid} back while the door is open."
+        },
+        {
+          "who": "adult",
+          "text": "Dice the bell pepper very small.",
+          "minutes": 3,
+          "hazard": "sharp",
+          "safety": "Sharp knife. {kid} stays at the table for this part."
+        },
+        {
+          "who": "kid",
+          "text": "Crack and whisk the eggs",
+          "how": [
+            "Tap an egg on the bowl and open it with grown-up help",
+            "Whisk in the milk until it is all yellow",
+            "Wash your hands with soap"
+          ],
+          "learns": [
+            "colors",
+            "helping"
+          ]
+        },
+        {
+          "who": "adult",
+          "text": "Bake the plain crust for 5 minutes.",
+          "minutes": 5,
+          "timer_min": 5,
+          "hazard": "hot",
+          "safety": "Hot oven. Keep {kid} back while the door is open."
+        },
+        {
+          "who": "adult",
+          "text": "Meanwhile, cook the pepper in a little butter over medium for 3 minutes. Add the eggs and stir until firm with no wet spots.",
+          "minutes": 5,
+          "hazard": "hot",
+          "safety": "Hot stove. Keep {kid} back from the stove."
+        },
+        {
+          "who": "adult",
+          "text": "Sprinkle half the cheddar on the crust. Top with the eggs and ham, then the rest of the cheddar.",
+          "minutes": 2,
+          "hazard": "hot",
+          "safety": "Hot food. Let it cool before {kid} touches it."
+        },
+        {
+          "who": "adult",
+          "text": "Bake until the cheese melts and the crust is golden, 8 to 10 minutes.",
+          "minutes": 10,
+          "timer_min": 8,
+          "hazard": "hot",
+          "safety": "Hot oven. Keep {kid} back while the door is open."
+        },
+        {
+          "who": "adult",
+          "text": "Cool 3 minutes, then cut into small squares for little ones.",
+          "minutes": 3,
+          "hazard": "hot",
+          "safety": "Hot food. Let it cool before {kid} touches it."
+        }
+      ],
+      "filter": {
+        "tags": [
+          "pork",
+          "breakfast-for-dinner",
+          "quick"
+        ],
+        "protein_g": null,
+        "fiber_g": null
+      },
+      "photo": {
+        "src": "photos/ham-egg-cheese-breakfast-pizza-sneaky-peppers.webp",
+        "alt": "Square-cut breakfast pizza topped with firm scrambled eggs, diced ham, tiny pepper bits and melted cheddar"
       }
     },
     {

@@ -1,6 +1,6 @@
 // Offline: app shell cached first (build plan section 12).
 // Bump CACHE on every content or code change. Older fc- caches are deleted on activate (other apps on the same origin are left alone).
-const CACHE = 'fc-v2-pub27';
+const CACHE = 'fc-v2-pub28';
 const ASSETS = [
   './',
   './css/app.css',
@@ -70,7 +70,9 @@ const ASSETS = [
   './photos/buffalo-chicken-dip.webp',
   './photos/build-your-own-tacos.webp',
   './photos/cheeseburger-pasta-sneaky-carrots.webp',
+  './photos/cheesy-chicken-spaghetti-bake-sneaky-peppers.webp',
   './photos/cheesy-quesadillas.webp',
+  './photos/chicken-alfredo-calzones-sneaky-spinach.webp',
   './photos/chicken-alfredo-spinach-pita-pizzas.webp',
   './photos/chicken-and-biscuit-dumplings.webp',
   './photos/chicken-and-corn-chowder.webp',
@@ -88,6 +90,7 @@ const ASSETS = [
   './photos/chinese-style-tomato-egg-rice.webp',
   './photos/corn-dog-muffins-and-fries.webp',
   './photos/creamy-chicken-mushroom-egg-noodles.webp',
+  './photos/creamy-italian-sausage-potato-spinach-soup.webp',
   './photos/creamy-tomato-spinach-chicken-rice.webp',
   './photos/crispy-oven-wings.webp',
   './photos/crispy-tenders-and-fries.webp',
@@ -101,12 +104,14 @@ const ASSETS = [
   './photos/fall-squash-mac.webp',
   './photos/french-bread-pizzas.webp',
   './photos/game-day-chili.webp',
+  './photos/garlic-butter-steak-bites-potatoes-green-beans.webp',
   './photos/greek-lemon-chicken-orzo-plates.webp',
   './photos/greek-lemon-chicken-rice-soup.webp',
   './photos/grilled-cheese-tomato-soup.webp',
   './photos/ham-and-cheese-sliders.webp',
   './photos/ham-and-pea-alfredo-bowties.webp',
   './photos/ham-and-white-bean-soup.webp',
+  './photos/ham-egg-cheese-breakfast-pizza-sneaky-peppers.webp',
   './photos/hamburger-steaks-onion-gravy-cauliflower-mash.webp',
   './photos/hamburger-vegetable-soup.webp',
   './photos/hawaiian-style-pork-pineapple-rice-bowls.webp',
@@ -145,6 +150,7 @@ const ASSETS = [
   './photos/red-lentil-sweet-potato-dal.webp',
   './photos/sheet-pan-bbq-pork-chops-potatoes.webp',
   './photos/sheet-pan-cheeseburger-sliders.webp',
+  './photos/sheet-pan-chicken-cordon-bleu-broccoli.webp',
   './photos/sheet-pan-chicken-fajitas.webp',
   './photos/sheet-pan-gnocchi-zucchini-tomatoes.webp',
   './photos/sheet-pan-lemon-chicken-pitas.webp',
