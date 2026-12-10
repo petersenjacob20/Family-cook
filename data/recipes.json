@@ -27410,7 +27410,7 @@
         },
         {
           "who": "adult",
-          "text": "Cook the spaghetti 2 minutes less than the box says, then drain it and set it aside.",
+          "text": "Cook half the box of spaghetti 2 minutes less than the box says, then drain it and set it aside.",
           "minutes": 8,
           "timer_min": 8,
           "hazard": "hot",
@@ -27640,7 +27640,7 @@
           "minutes": 6,
           "timer_min": 6,
           "hazard": "hot",
-          "safety": "Hot stove. Keep {kid} back from the stove."
+          "safety": "Hot stove. Keep {kid} back from the stove. Raw sausage. Wash hands and the board after."
         },
         {
           "who": "adult",
@@ -27818,7 +27818,7 @@
       "steps": [
         {
           "who": "adult",
-          "text": "Heat the oven to 425°F. Spray a big sheet pan.",
+          "text": "Heat the oven to 425°F. Spray a big sheet pan. Melt 3 tbsp butter in the microwave and let it cool.",
           "minutes": 2,
           "hazard": "hot",
           "safety": "Hot oven. Keep {kid} back while the door is open."
@@ -27828,7 +27828,7 @@
           "text": "Slice each chicken breast in half sideways to make thin cutlets. Season with salt, pepper and garlic powder.",
           "minutes": 5,
           "hazard": "sharp",
-          "safety": "Sharp knife. {kid} stays at the table for this part."
+          "safety": "Sharp knife. {kid} stays at the table for this part. Raw chicken. Wash hands and the board after."
         },
         {
           "who": "kid",
@@ -27846,7 +27846,8 @@
         {
           "who": "adult",
           "text": "Lay the cutlets on half the pan. Brush with mustard, top each with ham and half a Swiss slice, then press on the crumbs.",
-          "minutes": 4
+          "minutes": 4,
+          "safety": "Raw chicken. Wash hands and the board after."
         },
         {
           "who": "adult",
